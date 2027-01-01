@@ -1,28 +1,17 @@
-# Day 01 — Review
+## Review
 
-## Problem 001 — Running Sum
-Pattern: Prefix Sum
+### LC 1480
+- Pattern: Prefix Sum
+- My approach: Running accumulator with while loop
+- Optimized approach: Range-based iteration
+- Time: O(n)
+- Space: O(n)
+- Learning: reserve(), vector, range-based loops
 
-My approach:
-Maintain a cumulative sum and append it to the answer.
-
-Optimized:
-Can modify the original array using previous prefix values.
-
-Complexity:
-Time: O(n)
-Auxiliary space: O(n) for separate output.
-O(1) when modifying input.
-
-## Problem A71 — Way Too Long Words
-Pattern: String Manipulation + Mathematics
-
-My approach:
-Count characters between first and last using a loop.
-
-Optimized:
-middle = length - 2
-
-Complexity:
-Time: O(total input characters)
-Auxiliary space: O(1) per word.
+### CF 71A
+- Pattern: String Manipulation
+- My approach: Length condition and character extraction
+- Optimized approach: Same algorithm, portable output
+- Time: O(L) per word
+- Learning: front(), back(), length(), string indexing
+- C++23: std::print()

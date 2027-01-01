@@ -1,5 +1,6 @@
 #include <iostream>
 #include <string>
+#include <print>
 
 using namespace std;
 
@@ -12,15 +13,10 @@ int main(){
         cin >> word;
 
         if(word.length() > 10){
-            int count = 0;
-            for(int j = 1;j < word.length() - 1;j++){
-                count++;
-            };
-            cout << word[0] << to_string(count) << word[word.length() - 1] << endl;
-
+            print("{}{}{}\n",word.front(),to_string(word.length() - 2),word.back());
         }
         else{
-            cout << word << endl;
+            print("{}\n",word);
         }
     }
 }
